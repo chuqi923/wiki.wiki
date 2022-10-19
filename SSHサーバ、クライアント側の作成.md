@@ -1,8 +1,8 @@
-## SSHサーバ設定
+# SSHサーバ設定
 許可するクライアントの公開キーを authorized_keys ファイルに追加していく
 (winscpでadministatorを登録する場合、administrators_authorized_keysに追加する)
 
-#### sshd_configの設定
+**sshd_configの設定**
 ~~~
 # This is the sshd server system-wide configuration file.  See
 # sshd_config(5) for more information.
@@ -93,7 +93,7 @@ Match Group administrators
        AuthorizedKeysFile __PROGRAMDATA__/ssh/administrators_authorized_keys
 ~~~
 
-## クライアント側の設定
+# クライアント側の設定
 
 ### 鍵の作成
 
