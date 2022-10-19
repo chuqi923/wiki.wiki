@@ -1,4 +1,4 @@
-## nginxインストール
+# nginxインストール
 
 Webサイト https://nginx.org/
 
@@ -88,7 +88,7 @@ location  /test2 {
 ~~~
 ※ アプリケーションの へのリバースプロキシとして定義する
 
-## [WinSW](https://github.com/winsw/winsw)でサービス化
+# [WinSW](https://github.com/winsw/winsw)でサービス化
 
 (nginxをサービス化して、windowsのサービスに登録するツール)
 
